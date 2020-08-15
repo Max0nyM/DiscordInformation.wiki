@@ -40,10 +40,3 @@ To reset a bot token, click on "[Regenerate](https://github.com/Max0nyM/DiscordI
 **2.** Go to the **Appearance** section<br/>
 **3.** Enable **Developer Mode**<br/>
 **4.** Right click on the desired server or channel and click Copy ID<br/>
-
-### How to get a Direct Message Channel ID
-**1.** Open the desired direct message channel<br/>
-**2.** Press Ctrl+Shift+I (⌘⌥I on Mac) on Discord to show developer tools<br/>
-**3.** Navigate to the `Console` tab<br/>
-**4.** Type `window.location.href` and press Enter<br/>
-**5.** Copy the first long sequence of numbers inside the URL
